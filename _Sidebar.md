@@ -1,3 +1,7 @@
+# How to contribute
+
+# Installation instructions
+
 # Feature documentation
 
 ### Exchange rate providers
