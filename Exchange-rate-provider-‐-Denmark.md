@@ -1,11 +1,7 @@
-**Feature: Exchange rate provider - Danmarks Nationalbank**
-
-**Initial release: July 24**
-
-**Feature name: None**
-
-**Package: Finance Toolbox**
-
+**Feature: Exchange rate provider - Danmarks Nationalbank**\
+**Initial release: July 24**\
+**Feature name: None**\
+**Package: Finance Toolbox**\
 **Experimental: No**
 
 ***
