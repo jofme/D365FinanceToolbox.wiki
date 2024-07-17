@@ -62,5 +62,7 @@ A role request have the following stages:
 * **Expired:** The role assignment has expired
 * **Rejected:** The role was rejected during workflow approval
 
+You start the creation process by clicking on "Create role request"\
+![image](https://github.com/user-attachments/assets/42df21ac-6458-4151-a0ae-7c618c80535b)
 
 
