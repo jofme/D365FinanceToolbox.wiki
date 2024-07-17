@@ -23,7 +23,7 @@ The **Privileged Role Management** (PRM) feature offers advanced security role m
 ### Parameters
 `System administration / Setup / Privileged role management / Privileged role management parameters`\
 ![image](https://github.com/user-attachments/assets/d7cd8c16-ee41-4b21-925d-bade6ffd3b3d)
-* **Require approval:** Enables workflows
+* **Require approval:** Enables workflows. If not set, alle requests will be automatically approved
 * **Maximum length of assignment:** Maximum time a role can be assigned for
 * **Allow overlapping requests:** Enables uses to create requests for roles that has an existing open request
 
@@ -64,5 +64,23 @@ A role request have the following stages:
 
 You start the creation process by clicking on "Create role request"\
 ![image](https://github.com/user-attachments/assets/42df21ac-6458-4151-a0ae-7c618c80535b)
+
+### Workflow
+
+The workflow for PRM is called "User role request" and can be found using the following path:
+`System administration / Workflow / User workflows`
+
+The workflow types has the following actions available
+* **Approval:** Normal workflow approval
+* **Automated task:** Approve role
+* **Automated task:** Deny request
+
+![image](https://github.com/user-attachments/assets/cc29e0db-21d7-4747-8ee0-41a0a9f3f6e6)
+
+### Processor batch job
+
+The following batch job must be enabled for automatic assignment and expiration of roles:
+`System administration / Periodic / Privileged role management / Privileged role management processing `
+![image](https://github.com/user-attachments/assets/e9e90427-6af2-4e33-b156-b8376df1b29d)
 
 
