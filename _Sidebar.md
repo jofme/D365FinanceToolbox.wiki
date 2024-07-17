@@ -7,7 +7,7 @@
 ### Administrative tools
 
 - [Long running batch job business events](https://github.com/jofme/D365FinanceToolbox/wiki/Long-running-batch-job-business-events)
-- [Privileged role management](https://github.com/jofme/D365FinanceToolbox/wiki/Exchange-rate-provider-%E2%80%90-Denmark)  
+- [Privileged role management](https://github.com/jofme/D365FinanceToolbox/wiki/Privileged-role-management)  
 
 # Feature documentation (Extended Toolbox)
 
