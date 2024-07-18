@@ -4,14 +4,17 @@
 **Package: Finance Toolbox**\
 **Experimental: No**
 
-***
+## Privileged Role Management
 
+### Overview
 
 The exchange rate provider supports the following exchange rate sources:
 * Danmarks Nationalbank - GESMES/TS-XML endpoint - 7 Days
 * StatBank Denmark - Danmarks Statestik - Rates since 1977
 
 ![image](https://github.com/user-attachments/assets/85c4086d-03d4-4ce0-8cde-a56c89526b86)
+
+### Configuration
 
 Configurable sources:
 * Central Bank and StatBank
