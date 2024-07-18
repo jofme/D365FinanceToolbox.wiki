@@ -16,8 +16,23 @@ The **Privileged Role Management** (PRM) feature offers advanced security role m
 - **Workflow Approvals**
 - **Configurable Available Security Roles**
 - **Workflow-based role Checks**
-- **Just-in-time and timebound assignemtn of roles**
+- **Just-in-time and timebound assignment of roles**
+- **Least-privileged access to D365 F&O**
 - **Audit and Compliance - Register of ITSM process directly on role assignment**
+
+
+### Security roles
+**Finance Toolbox: Invoke privileged role management processing service**\
+Role that enables execution of PRM processing batchjob\
+**Finance Toolbox: Privileged role management administrator**\
+Configuration of parameters related to PRM\
+**Finance Toolbox: Privileged role management request manager**\
+Configuration of available roles, ability to see all roles and delegate approvals
+
+In addition to this, and extension to the System User role has been made. This gives the user rights to approve workflows assigned to the user\
+and create requests for the user itself.
+
+New roles can be defined for your organization, such as a restrictive role only for requests for service desk users.
 
 ### Parameters
 `System administration / Setup / Privileged role management / Privileged role management parameters`\
@@ -54,6 +69,8 @@ Role requests can be made in two ways:
 ![image](https://github.com/user-attachments/assets/acfedc13-46ee-48ad-920b-be23673d1bc3)
 ![image](https://github.com/user-attachments/assets/15c34833-78b2-4b37-8660-1182a64372d5)
 
+A created request will automatically get's it's earliest possible start date/time based on open requests for the user\
+New approved requests will automatically end overlapping requests with end date/time set to infinite.
 
 A role request have the following stages:
 * **Created:** A request has been created, but not yet submitted for workflow
@@ -72,7 +89,7 @@ An assigned role can always be ended immediately by clicking on the "End assignm
 
 ### Workflow
 
-The workflow for PRM is called "User role request" and can be found using the following path:
+The workflow for PRM is called "User role request" and can be found using the following path:\
 `System administration / Workflow / User workflows`
 
 The workflow types has the following actions available
@@ -82,10 +99,15 @@ The workflow types has the following actions available
 
 ![image](https://github.com/user-attachments/assets/cc29e0db-21d7-4747-8ee0-41a0a9f3f6e6)
 
+A list of requests assigned to the current user for approval can be found here:\
+`Common / Privileged role management / Role requests assigned to me`
+![image](https://github.com/user-attachments/assets/1b3599d8-fb66-4647-8ad6-159b1756b1de)
+
+
 ### Processor batch job
 
-The following batch job must be enabled for automatic assignment and expiration of roles:
-`System administration / Periodic / Privileged role management / Privileged role management processing `
+The following batch job must be enabled for automatic assignment and expiration of roles:\
+`System administration / Periodic / Privileged role management / Privileged role management processing `\
 ![image](https://github.com/user-attachments/assets/e9e90427-6af2-4e33-b156-b8376df1b29d)
 
 
