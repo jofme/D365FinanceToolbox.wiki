@@ -10,7 +10,7 @@
 
 The exchange rate provider supports the following exchange rate sources:
 * Danmarks Nationalbank - GESMES/TS-XML endpoint - 7 Days
-* StatBank Denmark - Danmarks Statestik - Rates since 1977
+* StatBank Denmark - Danmarks Statistik - Rates since 1977
 
 ### Configuration
 
