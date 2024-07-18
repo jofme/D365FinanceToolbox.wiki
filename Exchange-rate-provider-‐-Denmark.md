@@ -21,4 +21,4 @@ Configurable sources:
 * Central Bank only
 * StatBank only
 
-Notice: Central Bank will take precedence over StatBank 
+**Notice: Central Bank will take precedence over StatBank rates**
