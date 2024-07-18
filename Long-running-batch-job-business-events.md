@@ -4,9 +4,19 @@
 **Package: Finance Toolbox**\
 **Experimental: No**
 
-***
+## Long running batch job business events
+
+### Overview
 
 This feature opens up for having an event-based trigger for batch jobs that takes longer than expected to execute.\
+
+### Security roles
+
+**Finance Toolbox: Maintain system administration**\
+Role that enables configuration and execution of Finance Toolbox technical workloads\
+
+### Configuration
+
 The following fields will be added to the batch job:\
 ![image](https://github.com/user-attachments/assets/2450844a-e7ab-4cd3-bd66-a60bd74e4c93)
 
