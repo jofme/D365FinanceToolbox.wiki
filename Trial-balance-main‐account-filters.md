@@ -4,11 +4,15 @@
 **Package: Finance Toolbox Extended**\
 **Experimental: Yes**
 
-***
+##Main-account filters on trial balance form
+
+### Warning
 
 **Notice: This feature uses several "worst-practice" patterns**\
 **This was developed to solve a customer issue that blocked year-end processes**\
 **It has been tested on 10.0.40, on the customers pattern. Accurate results are not guaranteed, TEST BEFORE USING IN PROD**
+
+### Overview
 
 This feature will add the following field to the trial balance form:
 
