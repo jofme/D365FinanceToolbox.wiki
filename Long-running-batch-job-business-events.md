@@ -8,7 +8,7 @@
 
 ### Overview
 
-This feature opens up for having an event-based trigger for batch jobs that takes longer than expected to execute.\
+This feature allows for an event-based trigger for batch jobs that executes for longer than expected.
 
 ### Security roles
 
