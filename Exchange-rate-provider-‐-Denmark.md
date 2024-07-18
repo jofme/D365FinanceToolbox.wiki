@@ -4,7 +4,7 @@
 **Package: Finance Toolbox**\
 **Experimental: No**
 
-## Privileged Role Management
+## Exchange rate provider - Danmarks Nationalbank
 
 ### Overview
 
