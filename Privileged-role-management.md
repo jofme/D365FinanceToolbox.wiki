@@ -92,7 +92,7 @@ The workflow for PRM is called "User role request" and can be found using the fo
 
 The workflow types has the following actions available
 * **Approval:** Normal workflow approval
-* **Automated task:** Approve role
+* **Automated task:** Approve request
 * **Automated task:** Deny request
 
 ![image](https://github.com/user-attachments/assets/cc29e0db-21d7-4747-8ee0-41a0a9f3f6e6)
