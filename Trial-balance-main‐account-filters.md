@@ -4,7 +4,7 @@
 **Package: Finance Toolbox Extended**\
 **Experimental: Yes**
 
-##Main-account filters on trial balance form
+## Main-account filters on trial balance form
 
 ### Warning
 
