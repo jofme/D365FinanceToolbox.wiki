@@ -11,14 +11,13 @@
 The **Privileged Role Management** (PRM) feature offers advanced security role management capabilities designed to enhance the security and compliance of D365 F&O. This tool leverages request-based workflows to manage and control security roles within D365.
 
 ### Key Functionalities
-- **Self-Service Role Request:** Empowers users to request access to specific roles through a self-service portal, streamlining the process and reducing dependency on IT administrators.
-- **Request-Based Role Assignment:** Users can request access to specific roles, which are then subject to approval workflows, ensuring that role assignments are appropriately reviewed and authorized.
-- **Workflow Approvals:** Seamlessly integrates with the F&O workflow engine to automate and streamline the approval process, reducing manual intervention and the potential for errors.
-- **Configurable Available Security Roles:** Allows administrators to configure which security roles are available for selection, ensuring that only relevant roles are displayed to users and service desk staff.
-- **Enhanced ITSM Processes:** Improves ITSM by integrating role management with IT service processes, ensuring that access control is tightly coupled with service management and operational practices.
-- **Rule-Based Checks:** Implements rule-based checks based on the F&O workflow engine to enforce policies and requirements, such as ensuring a ticket has been specified on the request before it can proceed.
-- **Enhanced Security:** Provides a robust framework for managing privileged roles, minimizing the risk of unauthorized access and enhancing overall system security.
-- **Audit and Compliance:** Facilitates audit trails and compliance reporting by maintaining detailed logs of role assignment requests and approvals.
+- **Self-Service Role Request**
+- **Request-Based Role Assignment**
+- **Workflow Approvals**
+- **Configurable Available Security Roles**
+- **Workflow-based role Checks**
+- **Just-in-time and timebound assignemtn of roles**
+- **Audit and Compliance - Register of ITSM process directly on role assignment**
 
 ### Parameters
 `System administration / Setup / Privileged role management / Privileged role management parameters`\
@@ -44,14 +43,17 @@ Role can be configured for:
 Start date and end dates controls the dates for when a role can be requested\
 Max duration controls how many hours a role can be requested for
 
-### Request creations
+### Request creation
 
 Role requests can be made in two ways:
 * **Common:** Create request for own user (Self service role request)\
 `Common / Privileged role management / Role requests`
-* **System Administration:** Create requests for all users (Service desk role request)\
-`System administration / Inquiries / Privileged role management / Role requests`
 ![image](https://github.com/user-attachments/assets/f55582da-7d10-4b95-88af-5ae2fcb4da2f)
+* **System Administration:** Create requests for all users (Service desk role request)\
+`System administration / Inquiries / Privileged role management / All role requests`
+![image](https://github.com/user-attachments/assets/acfedc13-46ee-48ad-920b-be23673d1bc3)
+![image](https://github.com/user-attachments/assets/15c34833-78b2-4b37-8660-1182a64372d5)
+
 
 A role request have the following stages:
 * **Created:** A request has been created, but not yet submitted for workflow
@@ -64,6 +66,9 @@ A role request have the following stages:
 
 You start the creation process by clicking on "Create role request"\
 ![image](https://github.com/user-attachments/assets/42df21ac-6458-4151-a0ae-7c618c80535b)
+
+An assigned role can always be ended immediately by clicking on the "End assignment" button
+![image](https://github.com/user-attachments/assets/880e36bd-7cbb-4c93-8cd2-dc89c7412030)
 
 ### Workflow
 
