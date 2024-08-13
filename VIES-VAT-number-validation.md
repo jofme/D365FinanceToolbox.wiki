@@ -21,6 +21,10 @@ After enabling the feature, several new fields will appear in the application.
 <img width="1596" alt="image" src="https://github.com/user-attachments/assets/8b5192cf-a4ef-45f1-a894-a334aa37813f">
 <img width="1590" alt="image" src="https://github.com/user-attachments/assets/b8c84541-ede4-4ac3-b598-37e25c686031">
 
+### Security roles
+***
+**Finance Toolbox: Administer VIES VAT numbers**\
+Grants the ability to administer and invoke jobs related to VIES VAT number validation\
 
 ### Setup
 ***
@@ -67,3 +71,7 @@ The batch job for periodic VAT checks can be found using this path: `TAX - Perio
 **VAT numbers to check** restricts the number of VAT numbers that are checked in a single run. This is to avoid having the batch job check a large number of VAT numbers, and possible get the F&O instance blacklisted
 
 The batch job will automatically mark the VAT numbers either as valid or invalid.
+
+If you want to restrict the checked batch numbers to only active customers or vendors, click on filter, joins and Add. Then you can add the customer or vendor tables.
+
+<img width="457" alt="image" src="https://github.com/user-attachments/assets/4bc3b561-00f2-4b13-a400-2015e1a605c0">
