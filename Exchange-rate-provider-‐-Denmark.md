@@ -1,10 +1,10 @@
-**Feature: Exchange rate provider - Danmarks Nationalbank**\
-**Initial release: July 24**\
-**Feature name: None**\
-**Package: Finance Toolbox**\
+**Feature: Exchange Rate Provider - Danmarks Nationalbank**  
+**Initial Release: July 24**  
+**Feature Name: None**  
+**Package: Finance Toolbox**  
 **Experimental: No**
 
-## Exchange rate provider - Danmarks Nationalbank
+## Exchange Rate Provider - Danmarks Nationalbank
 
 ### Overview
 
@@ -21,4 +21,4 @@ Configurable sources:
 * Central Bank only
 * StatBank only
 
-**Notice: Central Bank will take precedence over StatBank rates**
+**Notice:** Central Bank rates will take precedence over StatBank rates.
