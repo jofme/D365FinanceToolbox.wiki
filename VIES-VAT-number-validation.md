@@ -15,25 +15,55 @@ This feature includes facilities for documenting all VIES VAT number checks perf
 [You can read more about VIES here](https://ec.europa.eu/taxation_customs/vies/#/help).  
 Please note the limitations stated on the help page, including actions that are considered abusive and the availability of the VAT databases.
 
+After enabling the feature, several new fields will appear in the application.
 
-### TODO - Setup
-
-<img width="1084" alt="image" src="https://github.com/user-attachments/assets/45f4e69d-352c-43b7-a813-68ba866bbc20">
-<img width="890" alt="image" src="https://github.com/user-attachments/assets/dcfaa59e-de6b-4b30-aa7c-5273c046e146">
-<img width="943" alt="image" src="https://github.com/user-attachments/assets/faee2d1b-2e33-4965-bcb3-7e70189762d8">
-
-### TODO - Job
-<img width="504" alt="image" src="https://github.com/user-attachments/assets/639c3274-1018-4f7b-91cf-0b4506867e17">
+<img width="794" alt="image" src="https://github.com/user-attachments/assets/e0de2a7c-8242-407f-917a-cba094a7afad">
+<img width="1596" alt="image" src="https://github.com/user-attachments/assets/8b5192cf-a4ef-45f1-a894-a334aa37813f">
+<img width="1590" alt="image" src="https://github.com/user-attachments/assets/b8c84541-ede4-4ac3-b598-37e25c686031">
 
 
-...Date range
+### Setup
+***
 
-### TODO - VAT Number Table
-<img width="1140" alt="image" src="https://github.com/user-attachments/assets/adea14f6-d5a0-4ce7-8b34-9232bd2caa56">
+Before the VIES feature can be used, several parameters need to be configured.
 
+The parameters can be found using this path: `TAX - Setup - VIES - VIES parameters`
 
-### TODO - Overview
-<img width="1500" alt="image" src="https://github.com/user-attachments/assets/a2386094-588f-4584-b525-01a9c58da3b8">
-...Show entity for reporting purpose
+![image](https://github.com/user-attachments/assets/54562974-c85f-45f7-b7ce-d0cdbeb2be48)
 
+The different VIES endpoints can be found in the **ENDPOINTS** group. These are defaulted but can be modified if needed.  
+**Block posting for invalid VAT numbers** controls the blocking if the customer or vendor has a VAT number that the VIES check returned as invalid.  
+**VALIDATE ON** controls whether a validation occurs when a VAT number is created.
 
+***
+
+![image](https://github.com/user-attachments/assets/dcfaa59e-de6b-4b30-aa7c-5273c046e146)  
+Member states control the countries/member states that are enabled for VIES.  
+The first time you open the tab, it will be empty. Click on **Reload member states** to fetch the available countries.
+
+***
+
+![image](https://github.com/user-attachments/assets/faee2d1b-2e33-4965-bcb3-7e70189762d8)  
+Number sequences must be configured if you want to perform periodic VIES check runs.
+
+### Periodic VIES Checks
+***
+
+Periodic VIES check runs consist of two parts: the batch job itself and the result page of the VIES check runs.  
+The finished VIES check runs can be found using this path: `Tax - Inquiries and reports - VIES - VIES VAT number checks`.
+
+![image](https://github.com/user-attachments/assets/6defe342-f483-4440-9a26-dcb5ab0f6a81)  
+![Screenshot 2024-08-13 at 20 25 51](https://github.com/user-attachments/assets/3429175f-9a65-4299-8e64-fcf0486d24a7)
+
+Alerts on VIES runs can be made either with a custom alert or a business event on the entity for the VIES VAT number check table.
+
+***
+The batch job for periodic VAT checks can be found using this path: `TAX - Periodic tasks - VIES - Validate VAT numbers`
+
+<img width="478" alt="image" src="https://github.com/user-attachments/assets/c85b12f0-3eb5-4ddb-811b-4e3cda77d26b">
+
+**Check older than days** only checks VAT number that haven't been check for X number of days.
+
+**VAT numbers to check** restricts the number of VAT numbers that are checked in a single run. This is to avoid having the batch job check a large number of VAT numbers, and possible get the F&O instance blacklisted
+
+The batch job will automatically mark the VAT numbers either as valid or invalid.
