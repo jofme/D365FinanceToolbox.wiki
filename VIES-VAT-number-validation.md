@@ -1,6 +1,6 @@
 **Feature: VIES VAT number validation**  
 **Initial Release: August 24**  
-**Feature Name: None**  
+**Feature Name: Finance Toolbox: VIES validation**  
 **Package: Finance Toolbox**  
 **Experimental: No**
 
