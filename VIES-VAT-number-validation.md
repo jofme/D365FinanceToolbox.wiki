@@ -37,8 +37,9 @@ The parameters can be found using this path: `TAX - Setup - VIES - VIES paramete
 
 * The different VIES endpoints can be found in the **ENDPOINTS** group. These are defaulted but can be modified if needed.  
 * **BLOCK POSTING FOR INVALID VAT NUMBERS** controls the blocking if the customer or vendor has a VAT number that the VIES check returned as invalid.  
-* **VALIDATE ON** controls whether a validation occurs when a new record is created in `TAX Exempt Numbers` form.\
-In addition to the status being updated, an infolog message will inform the user on the validity, name of the entity and the entities addressing. This can be used to ensure that the business has specified the correct VAT number.
+* **VALIDATE ON** controls whether a validation occurs when a new record is created in the `TAX Exempt Numbers` form.  
+  In addition to the status being updated, an infolog message will inform the user about the validity, name of the entity, and the entity's address. This can be used to ensure that the business has specified the correct VAT number.
+
 
 ***
 
