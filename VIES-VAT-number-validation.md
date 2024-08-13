@@ -8,8 +8,13 @@
 
 ### Overview
 
-The VIES VAT interfaces enables validation of VAT numbers used for trade in the European Union.
-It is mandatory in some regions
+The VIES VAT number validation feature is a feature that enables companies to verify the validity of VAT numbers for companies domiciled in the EU using the VIES VAT number validation service. This can be done both at the time of creation and through periodic checks.
+
+This feature includes facilities for documenting all VIES VAT number checks performed, and if required, it can automatically block customers or vendors with invalid or non-active VAT numbers.
+
+[You can read more about VIES here](https://ec.europa.eu/taxation_customs/vies/#/help).  
+Please note the limitations stated on the help page, including actions that are considered abusive and the availability of the VAT databases.
+
 
 ### TODO - Setup
 
