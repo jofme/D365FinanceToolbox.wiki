@@ -24,7 +24,7 @@ After enabling the feature, several new fields will appear in the application.
 ### Security roles
 ***
 **Finance Toolbox: Administer VIES VAT numbers**\
-Grants the ability to administer and invoke jobs related to VIES VAT number validation\
+Grants the ability to administer and invoke jobs related to VIES VAT number validation
 
 ### Setup
 ***
