@@ -31,6 +31,7 @@ The feature can be used in several scenarios:
 The flow is as follows:
 1. User requests role, either for himself or on behalf of another user.
 > Example: User starts at a company, and he needs to have the auditor role. A request is made on behalf of the user\
+> Example: Consultant needs to help with year-end closing procedures. The consultant creates his own self-service role request\
 > Example: A new ISV solution gets installed, and one or more roles needs to be added to an Entra Id group in F&O (Consider a user as an Entra ID group)
 2. Role gets sent through an approval process (Either Workflow or short-circuited using a parameter) .
 3. If approved: The role gets assigned to user.
