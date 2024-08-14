@@ -8,8 +8,19 @@
 
 ### Overview
 
-The **Privileged Role Management** (PRM) feature offers advanced request-based security role assignment capabilities for D365 F&O, with a complete trail of all assignments and approvals. This trail can be exported using entities, and be used for IT auditing.
-This feature can use D365 F&O workflows to manage and control security roles within D365.
+The **Privileged Role Management** (PRM) feature offers advanced request-based security role assignment capabilities targeted entities that want to achieve SOX compliance.  
+PRM comes with a complete trail of all requests, approval steps and assignments. This trail can be exported using data entities, and be used for IT auditing. 
+
+It uses standard security roles; All it does is that it adds or removes roles from a user.
+
+_**Notice:** Organization assignment is not yet supported_
+
+This feature can use D365 F&O workflows to manage and control security roles within D365, and with approvals tailored to the entity needs.
+
+  ![image](https://github.com/user-attachments/assets/f55582da-7d10-4b95-88af-5ae2fcb4da2f)
+
+
+
 
 The feature can be used in several fashions:
 - Support staff assigning roles to users or groups, with one or more mandatory references.
@@ -65,7 +76,6 @@ Role requests can be made in two ways:
 - **System Administration:** Create requests for all users (Service desk role request)  
   `System administration / Inquiries / Privileged role management / All role requests`  
   ![image](https://github.com/user-attachments/assets/acfedc13-46ee-48ad-920b-be23673d1bc3)  
-  ![image](https://github.com/user-attachments/assets/15c34833-78b2-4b37-8660-1182a64372d5)
 
 A created request will automatically get its earliest possible start date/time based on open requests for the user.  
 New approved requests will automatically end overlapping requests with the end date/time set to infinite.
