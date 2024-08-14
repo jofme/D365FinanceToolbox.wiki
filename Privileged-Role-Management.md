@@ -18,6 +18,8 @@ The feature can be used in several fashions:
 - External supporters needs to request roles for themselves.
 - Time-boxed self-service role assignments.
 
+***
+
 ### Security Roles
 - **Finance Toolbox: Invoke privileged role management processing service**  
   Role that enables execution of PRM processing batch job.
@@ -26,7 +28,7 @@ The feature can be used in several fashions:
 - **Finance Toolbox: Privileged role management request manager**  
   Configuration of available roles, ability to see all roles, and delegate approvals.
 
-New roles can be defined for your organization, such as a restrictive role only for requests for service desk users.
+***
 
 ### Parameters
 `System administration / Setup / Privileged role management / Privileged role management parameters`  
