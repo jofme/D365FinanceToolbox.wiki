@@ -2,9 +2,9 @@
 
 ## About the Project
 
-**D365 Finance Toolbox** is a comprehensive collection of extensions, enhancements, and 'nice-to-haves' for finance and related workloads. Developed by the community, for the community, our goal is to streamline and optimize financial processes within Dynamics 365.
+**D365 Finance Toolbox** is a collection of extensions, enhancements and 'nice-to-haves' for finance and related workloads. By the community, for the community!
 
-This project draws inspiration from the [D365FOAdminToolkit](https://github.com/ameyer505/D365FOAdminToolkit) project, building upon its principles to deliver even greater functionality.
+Inspired by the https://github.com/ameyer505/D365FOAdminToolkit project.
 
 ## Contact and Contribution
 
