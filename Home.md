@@ -6,10 +6,6 @@
 
 This project draws inspiration from the [D365FOAdminToolkit](https://github.com/ameyer505/D365FOAdminToolkit) project, building upon its principles to deliver even greater functionality.
 
-## Features and Documentation
-
-Our documentation is designed to help you get the most out of the toolbox, whether you're a developer adding new features or a user looking to enhance your financial workflows.
-
 ## Contact and Contribution
 
 **We'd LOVE to have you contribute!**
