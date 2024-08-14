@@ -12,10 +12,9 @@ The **Privileged Role Management** (PRM) feature offers advanced request-based s
 PRM comes with a complete trail of all requests, approvals and assignments. This trail can be exported using data entities, and be used for IT auditing. 
 
 _It uses standard security roles; All it does is that it adds or removes roles from a user_
+_**Notice:** Organization assignment is not yet supported_
 
 This feature can use D365 F&O workflows to manage and control security roles within D365, and with approvals tailored to an entity.
-
-_**Notice:** Organization assignment is not yet supported_
 
 The feature can be used in several scenarios:
 - Support staff assigning roles to users or groups, with one or more mandatory references.
