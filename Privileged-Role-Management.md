@@ -10,14 +10,6 @@
 
 The **Privileged Role Management** (PRM) feature offers advanced security role management capabilities designed to enhance the security and compliance of D365 F&O. This tool leverages request-based workflows to manage and control security roles within D365.
 
-### Key Functionalities
-- **Request-Based Role Assignment**
-- **Workflow Approvals and Automated Approvals**
-- **Configurable Available Security Roles**
-- **Just-in-time and Timebound Assignment of Roles**
-- **Least-privileged Access to D365 F&O**
-- **Audit and Compliance - Register of ITSM process Directly on Role Assignment**
-
 ### Security Roles
 - **Finance Toolbox: Invoke privileged role management processing service**  
   Role that enables execution of PRM processing batch job.
@@ -25,8 +17,6 @@ The **Privileged Role Management** (PRM) feature offers advanced security role m
   Configuration of parameters related to PRM.
 - **Finance Toolbox: Privileged role management request manager**  
   Configuration of available roles, ability to see all roles, and delegate approvals.
-
-In addition to these, an extension to the System User role has been made. This gives the user rights to approve workflows assigned to them and create requests for themselves.
 
 New roles can be defined for your organization, such as a restrictive role only for requests for service desk users.
 
