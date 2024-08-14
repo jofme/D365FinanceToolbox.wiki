@@ -8,7 +8,7 @@
 
 ### Overview
 
-The **Privileged Role Management** (PRM) feature offers advanced request-based security role assignment capabilities targeted entities that want to achieve SOX or GXP compliance.  
+The **Privileged Role Management** (PRM) feature offers advanced request-based security role assignment capabilities targeted entities that want to achieve SOX or GXP compliance. This feature is 100% self-contained.
 PRM comes with a complete trail of all requests, approvals and assignments. This trail can be exported using data entities, and be used for IT auditing. 
 
 _It uses standard security roles; All it does is that it adds or removes roles from a user_
@@ -20,7 +20,7 @@ _**Notice:** Organization assignment is not yet supported_
 The feature can be used in several scenarios:
 - Support staff assigning roles to users or groups, with one or more mandatory references.
 - Documentation of approval process for role assignment.
-- Consultants or auditors needs certain roles for a set amount of time.
+- Users, consultants or auditors needs certain roles for a set amount of time.
 - External supporters needs to request roles for themselves.
 - Time-boxed self-service role assignments.
 
