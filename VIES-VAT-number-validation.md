@@ -76,6 +76,6 @@ The batch job for periodic VAT checks can be found using this path: `TAX - Perio
 
 The batch job will automatically mark the VAT numbers either as valid or invalid.
 
-If you want to restrict the checked batch numbers to only active customers or vendors, click on filter, joins and Add. Then you can add the customer or vendor tables.
+If you want to restrict the checked VATR numbers to only ones on active customers or vendors, click on filter, joins and Add. Then you can add the customer or vendor tables and add relevant ranges.
 
 <img width="457" alt="image" src="https://github.com/user-attachments/assets/4bc3b561-00f2-4b13-a400-2015e1a605c0">
